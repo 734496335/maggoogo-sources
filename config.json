@@ -1,29 +1,29 @@
 {
-  "latest_version": "0.3.0",
+  "latest_version": "0.3.1",
   "min_version": "0.2.5",
   "download": {
-    "primary": "https://media.magnetgoogo.com/apk/v0.3.0/app-release.apk",
+    "primary": "https://media.magnetgoogo.com/apk/v0.3.1/app-release.apk",
     "mirrors": [
-      "https://wwbdy.lanzn.com/il3n94g1ytdi",
+      "https://wwbdy.lanzn.com/iZO7v4hdko0j",
       "https://magnetgoogo.com",
-      "https://api.naoshiquan.com/download/v0.3.0/app-release.apk",
-      "https://github.com/734496335/magnetgoogo/releases/download/v0.3.0/app-release.apk"
+      "https://api.naoshiquan.com/download/v0.3.1/app-release.apk",
+      "https://github.com/734496335/magnetgoogo/releases/download/v0.3.1/app-release.apk"
     ]
   },
-  "announcement": "首页搜索按钮与快捷入口更新\n搜索结果支持 4K 筛选\n蓝奏云(密码：8888)",
+  "announcement": "新增 70+ 直连独立搜索池，搜索覆盖翻倍\n修复多源体积、日期识别与精准匹配\n蓝奏云(密码：8888)",
   "announcement_i18n": {
-    "zh": "首页搜索按钮与快捷入口更新\n搜索结果支持 4K 筛选\n蓝奏云(密码：8888)",
-    "en": "Updated home search and shortcuts\n4K search filter\nLanzouCloud (password: 8888)",
-    "es": "Nuevo diseño de búsqueda y accesos en el inicio\nFiltro 4K\nLanzouCloud (contraseña: 8888)",
-    "ru": "Обновлены поиск и ярлыки на главной\nФильтр 4K\nLanzouCloud (пароль: 8888)",
-    "pt": "Busca e atalhos da tela inicial atualizados\nFiltro 4K\nLanzouCloud (senha: 8888)",
-    "ja": "ホームの検索とショートカットを更新\n4K検索フィルター\nLanzouCloud（パスワード：8888）",
-    "ko": "홈 검색과 바로가기 개선\n4K 검색 필터\nLanzouCloud (비밀번호: 8888)",
-    "fr": "Recherche et raccourcis d’accueil mis à jour\nFiltre 4K\nLanzouCloud (mot de passe : 8888)",
-    "de": "Suche und Kurzbefehle auf der Startseite aktualisiert\n4K-Suchfilter\nLanzouCloud (Passwort: 8888)",
-    "ar": "تحديث البحث والاختصارات في الصفحة الرئيسية\nفلتر البحث 4K\nLanzouCloud (كلمة المرور: 8888)"
+    "zh": "新增 70+ 直连独立搜索池，搜索覆盖翻倍\n修复多源体积、日期识别与精准匹配\n蓝奏云(密码：8888)",
+    "en": "Added 70+ direct independent search pools\nImproved size, date parsing and match precision\nLanzouCloud (password: 8888)",
+    "es": "Más de 70 nuevos índices de búsqueda independientes\nMejoras en tamaño, fecha y precisión de resultados\nLanzouCloud (contraseña: 8888)",
+    "ru": "Добавлено 70+ новых независимых источников поиска\nУлучшены распознавание размера, даты и точность\nLanzouCloud (пароль: 8888)",
+    "pt": "Adicionados 70+ novos índices independentes de busca\nMelhorias no tamanho, data e precisão dos resultados\nLanzouCloud (senha: 8888)",
+    "ja": "70以上の独立検索プールを追加\nファイルサイズ・日付解析と検索精度を改善\nLanzouCloud（パスワード：8888）",
+    "ko": "70개 이상의 독립 검색 풀 추가\n파일 크기·날짜 인식 및 검색 정확도 개선\nLanzouCloud (비밀번호: 8888)",
+    "fr": "Plus de 70 nouveaux index de recherche indépendants\nTaille, date et précision de recherche améliorées\nLanzouCloud (mot de passe : 8888)",
+    "de": "Über 70 neue unabhängige Suchquellen hinzugefügt\nGrößen-, Datums- und Treffergenauigkeit verbessert\nLanzouCloud (Passwort: 8888)",
+    "ar": "إضافة أكثر من 70 مصدر بحث مستقل جديد\nتحسين عرض الحجم والتاريخ ودقة النتائج\nLanzouCloud (كلمة المرور: 8888)"
   },
   "source_expiry_hours": 72,
   "source_schema_version": 1,
-  "updated_at": "2026-11-15T06:45:10.784270Z"
+  "updated_at": "2026-11-26T11:39:26Z"
 }
