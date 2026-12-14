@@ -1,29 +1,29 @@
 {
-  "latest_version": "0.3.4",
+  "latest_version": "0.3.5",
   "min_version": "0.2.5",
   "download": {
-    "primary": "https://media.magnetgoogo.com/apk/v0.3.4/app-release.apk",
+    "primary": "https://media.magnetgoogo.com/apk/v0.3.5/app-release.apk",
     "mirrors": [
-      "https://wwbdy.lanzn.com/iHui74jhhnpg",
+      "https://wwbdy.lanzn.com/ikR0z4jmj1of",
       "https://magnetgoogo.com",
-      "https://api.naoshiquan.com/download/v0.3.4/app-release.apk",
-      "https://github.com/734496335/magnetgoogo/releases/download/v0.3.4/app-release.apk"
+      "https://api.naoshiquan.com/download/v0.3.5/app-release.apk",
+      "https://github.com/734496335/magnetgoogo/releases/download/v0.3.5/app-release.apk"
     ]
   },
-  "announcement": "精简并扩容31个高命中搜索源，结果更全更快\n新增深色主题玻璃搜索按钮，修复体积与时间显示\n蓝奏云(密码：8888)",
+  "announcement": "扩容至51个高命中独立搜索池（82条规则），全面提升影视、动漫、游戏与资源覆盖\n增强列表页直提与时间/体积字段校准\n蓝奏云(密码：8888)",
   "announcement_i18n": {
-    "zh": "精简并扩容31个高命中搜索源，结果更全更快\n新增深色主题玻璃搜索按钮，修复体积与时间显示\n蓝奏云(密码：8888)",
-    "en": "Upgraded 31 high-hit search pools for faster, fuller results\nAdded dark glass search button and fixed size/date parsing\nLanzouCloud (password: 8888)",
-    "es": "31 fuentes de búsqueda optimizadas para resultados más completos\nNuevo botón oscuro de cristal y mejoras en tamaño y fecha\nLanzouCloud (contraseña: 8888)",
-    "ru": "Обновлен пул из 31 источника для более быстрого и полного поиска\nТемная стеклянная кнопка поиска и точные размеры/даты\nLanzouCloud (пароль: 8888)",
-    "pt": "31 fontes de busca otimizadas para resultados mais rápidos e completos\nNovo botão escuro de vidro e correções de tamanho e data\nLanzouCloud (senha: 8888)",
-    "ja": "高ヒット率の31検索ソースへ刷新し検索結果がより速く充実\nダークテーマのガラス検索ボタン追加・容量と日付表示を改善\nLanzouCloud（パスワード：8888）",
-    "ko": "적중률 높은 31개 검색 소스로 개편하여 더 빠르고 풍부한 결과 제공\n다크 테마 글래스 검색 버튼 추가 및 용량·날짜 표시 개선\nLanzouCloud (비밀번호: 8888)",
-    "fr": "31 sources de recherche optimisées pour des résultats plus complets\nNouveau bouton sombre effet verre et tailles/dates corrigées\nLanzouCloud (mot de passe : 8888)",
-    "de": "31 optimierte Suchquellen für schnellere und vollständigere Treffer\nDunkler Glas-Suchbutton sowie präzise Größen- und Datumsanzeige\nLanzouCloud (Passwort: 8888)",
-    "ar": "تحديث وتوسيع 31 مصدراً عالي الدقة لنتائج أسرع وأشمل\nإضافة زر بحث زجاجي للوضع الداكن وتحسين عرض الحجم والتاريخ\nLanzouCloud (كلمة المرور: 8888)"
+    "zh": "扩容至51个高命中独立搜索池（82条规则），全面提升影视、动漫、游戏与资源覆盖\n增强列表页直提与时间/体积字段校准\n蓝奏云(密码：8888)",
+    "en": "Expanded to 51 high-hit independent search pools (82 rules) for broader movie, anime, game, and software coverage\nEnhanced direct list extraction and size/date normalization\nLanzouCloud (password: 8888)",
+    "es": "Ampliado a 51 fuentes independientes de búsqueda (82 reglas) para mayor cobertura\nExtracción directa mejorada y normalización de tamaño y fecha\nLanzouCloud (contraseña: 8888)",
+    "ru": "Расширено до 51 независимого пула поиска (82 правила) для полного охвата\nУлучшенное извлечение списков и точность размеров и дат\nLanzouCloud (пароль: 8888)",
+    "pt": "Expandido para 51 pools de busca independentes (82 regras) com cobertura ampliada\nExtração direta aprimorada e calibração de tamanho/data\nLanzouCloud (senha: 8888)",
+    "ja": "51個の独立検索プール（82ルール）へ大幅拡充し検索網羅性を向上\n直接抽出と容量・日付の精度を強化\nLanzouCloud（パスワード：8888）",
+    "ko": "51개 독립 검색 풀(82개 규칙)로 확장하여 검색 결과 범위 대폭 강화\n직접 목록 추출 및 용량·날짜 정확도 개선\nLanzouCloud (비밀번호: 8888)",
+    "fr": "Étendu à 51 pools de recherche indépendants (82 règles) pour une couverture élargie\nExtraction directe améliorée et calibrage taille/date\nLanzouCloud (mot de passe : 8888)",
+    "de": "Auf 51 unabhängige Such-Pools (82 Regeln) für breitere Trefferabdeckung erweitert\nDirektextraktion sowie Größen- und Datumsabgleich verbessert\nLanzouCloud (Passwort: 8888)",
+    "ar": "توسيع نطاق البحث إلى 51 مجمعاً مستقلاً (82 قاعدة) لتغطية أوسع\nتحسين الاستخراج المباشر ومعايرة الحجم والتاريخ\nLanzouCloud (كلمة المرور: 8888)"
   },
   "source_expiry_hours": 72,
   "source_schema_version": 1,
-  "updated_at": "2026-12-12T23:08:26Z"
+  "updated_at": "2026-12-14T00:15:48Z"
 }
