@@ -1,29 +1,29 @@
 {
-  "latest_version": "0.3.5",
+  "latest_version": "0.3.6",
   "min_version": "0.2.5",
   "download": {
-    "primary": "https://media.magnetgoogo.com/apk/v0.3.5/app-release.apk",
+    "primary": "https://media.magnetgoogo.com/apk/v0.3.6/app-release.apk",
     "mirrors": [
-      "https://wwbdy.lanzn.com/ikR0z4jmj1of",
+      "https://wwbdy.lanzn.com/ikJDK4kg8d7e",
       "https://magnetgoogo.com",
-      "https://api.naoshiquan.com/download/v0.3.5/app-release.apk",
-      "https://github.com/734496335/magnetgoogo/releases/download/v0.3.5/app-release.apk"
+      "https://api.naoshiquan.com/download/v0.3.6/app-release.apk",
+      "https://github.com/734496335/magnetgoogo/releases/download/v0.3.6/app-release.apk"
     ]
   },
-  "announcement": "扩容至51个高命中独立搜索池（82条规则），全面提升影视、动漫、游戏与资源覆盖\n增强列表页直提与时间/体积字段校准\n蓝奏云(密码：8888)",
+  "announcement": "新增4KMonitor与飞鱼磁力独立源池（52池/85规则），修复迅雷解析与影视双语详情\n全新会员权益与安全防护体系上线（免费用户享每日3次极速搜索）\n蓝奏云(密码：8888)",
   "announcement_i18n": {
-    "zh": "扩容至51个高命中独立搜索池（82条规则），全面提升影视、动漫、游戏与资源覆盖\n增强列表页直提与时间/体积字段校准\n蓝奏云(密码：8888)",
-    "en": "Expanded to 51 high-hit independent search pools (82 rules) for broader movie, anime, game, and software coverage\nEnhanced direct list extraction and size/date normalization\nLanzouCloud (password: 8888)",
-    "es": "Ampliado a 51 fuentes independientes de búsqueda (82 reglas) para mayor cobertura\nExtracción directa mejorada y normalización de tamaño y fecha\nLanzouCloud (contraseña: 8888)",
-    "ru": "Расширено до 51 независимого пула поиска (82 правила) для полного охвата\nУлучшенное извлечение списков и точность размеров и дат\nLanzouCloud (пароль: 8888)",
-    "pt": "Expandido para 51 pools de busca independentes (82 regras) com cobertura ampliada\nExtração direta aprimorada e calibração de tamanho/data\nLanzouCloud (senha: 8888)",
-    "ja": "51個の独立検索プール（82ルール）へ大幅拡充し検索網羅性を向上\n直接抽出と容量・日付の精度を強化\nLanzouCloud（パスワード：8888）",
-    "ko": "51개 독립 검색 풀(82개 규칙)로 확장하여 검색 결과 범위 대폭 강화\n직접 목록 추출 및 용량·날짜 정확도 개선\nLanzouCloud (비밀번호: 8888)",
-    "fr": "Étendu à 51 pools de recherche indépendants (82 règles) pour une couverture élargie\nExtraction directe améliorée et calibrage taille/date\nLanzouCloud (mot de passe : 8888)",
-    "de": "Auf 51 unabhängige Such-Pools (82 Regeln) für breitere Trefferabdeckung erweitert\nDirektextraktion sowie Größen- und Datumsabgleich verbessert\nLanzouCloud (Passwort: 8888)",
-    "ar": "توسيع نطاق البحث إلى 51 مجمعاً مستقلاً (82 قاعدة) لتغطية أوسع\nتحسين الاستخراج المباشر ومعايرة الحجم والتاريخ\nLanzouCloud (كلمة المرور: 8888)"
+    "zh": "新增4KMonitor与飞鱼磁力独立源池（52池/85规则），修复迅雷解析与影视双语详情\n全新会员权益与安全防护体系上线（免费用户享每日3次极速搜索）\n蓝奏云(密码：8888)",
+    "en": "Added 4KMonitor & Feiyu independent pools (52 pools / 85 rules), fixed Xunlei magnet parsing and bilingual media details\nLaunched VIP membership & enhanced security (includes 3 free daily searches)\nLanzouCloud (password: 8888)",
+    "es": "Añadidos nuevos pools independientes (52 pools / 85 reglas), mejoras en enlaces magnet y detalles bilingües\nMembresía VIP disponible (incluye 3 búsquedas diarias gratuitas)\nLanzouCloud (contraseña: 8888)",
+    "ru": "Добавлены новые независимые пулы поиска (52 пула / 85 правил), улучшены magnet-ссылки и описания медиа\nДоступна VIP-подписка (включено 3 бесплатных поиска в день)\nLanzouCloud (пароль: 8888)",
+    "pt": "Adicionados novos pools independentes (52 pools / 85 regras), melhorias em links magnet e detalhes de mídia\nAssinatura VIP disponível (inclui 3 buscas diárias gratuitas)\nLanzouCloud (senha: 8888)",
+    "ja": "独立検索プールを52プール（85ルール）へ拡充、マグネット解析とメディア詳細を改善\nVIPメンバーシップ対応（毎日3回の無料検索付き）\nLanzouCloud（パスワード：8888）",
+    "ko": "독립 검색 풀 52개(85개 규칙)로 확장, 마그넷 파싱 및 미디어 상세 정보 개선\nVIP 멤버십 지원 (매일 무료 검색 3회 제공)\nLanzouCloud (비밀번호: 8888)",
+    "fr": "Extension à 52 pools de recherche indépendants (85 règles), amélioration des liens magnet et des fiches médias\nAbonnement VIP disponible (3 recherches gratuites par jour incluses)\nLanzouCloud (mot de passe : 8888)",
+    "de": "Erweitert auf 52 unabhängige Such-Pools (85 Regeln), verbesserte Magnet-Analyse und Mediendetails\nVIP-Mitgliedschaft verfügbar (inkl. 3 kostenloser Suchen täglich)\nLanzouCloud (Passwort: 8888)",
+    "ar": "توسيع البحث إلى 52 مجمعاً مستقلاً (85 قاعدة) وتحسين روابط المغناطيس وتفاصيل الوسائط\nتوفّر عضوية VIP (مع 3 عمليات بحث مجانية يومياً)\nLanzouCloud (كلمة المرور: 8888)"
   },
   "source_expiry_hours": 72,
   "source_schema_version": 1,
-  "updated_at": "2026-12-14T00:15:48Z"
+  "updated_at": "2026-12-22T00:35:54Z"
 }
