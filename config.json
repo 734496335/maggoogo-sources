@@ -1,29 +1,29 @@
 {
-  "latest_version": "0.3.6",
+  "latest_version": "0.3.7",
   "min_version": "0.2.5",
   "download": {
-    "primary": "https://media.magnetgoogo.com/apk/v0.3.6/app-release.apk",
+    "primary": "https://media.magnetgoogo.com/apk/v0.3.7/app-release.apk",
     "mirrors": [
-      "https://wwbdy.lanzn.com/ikJDK4kg8d7e",
+      "https://wwbdy.lanzn.com/ich034kq9s7a",
       "https://magnetgoogo.com",
-      "https://api.naoshiquan.com/download/v0.3.6/app-release.apk",
-      "https://github.com/734496335/magnetgoogo/releases/download/v0.3.6/app-release.apk"
+      "https://api.naoshiquan.com/download/v0.3.7/app-release.apk",
+      "https://github.com/734496335/magnetgoogo/releases/download/v0.3.7/app-release.apk"
     ]
   },
-  "announcement": "新增4KMonitor与飞鱼磁力独立源池（52池/85规则），修复迅雷解析与影视双语详情\n全新会员权益与安全防护体系上线（免费用户享每日3次极速搜索）\n蓝奏云(密码：8888)",
+  "announcement": "新增11个磁力源（共62个独立源），优化搜索速度，修复已知Bug\n蓝奏云(密码：8888)",
   "announcement_i18n": {
-    "zh": "新增4KMonitor与飞鱼磁力独立源池（52池/85规则），修复迅雷解析与影视双语详情\n全新会员权益与安全防护体系上线（免费用户享每日3次极速搜索）\n蓝奏云(密码：8888)",
-    "en": "Added 4KMonitor & Feiyu independent pools (52 pools / 85 rules), fixed Xunlei magnet parsing and bilingual media details\nLaunched VIP membership & enhanced security (includes 3 free daily searches)\nLanzouCloud (password: 8888)",
-    "es": "Añadidos nuevos pools independientes (52 pools / 85 reglas), mejoras en enlaces magnet y detalles bilingües\nMembresía VIP disponible (incluye 3 búsquedas diarias gratuitas)\nLanzouCloud (contraseña: 8888)",
-    "ru": "Добавлены новые независимые пулы поиска (52 пула / 85 правил), улучшены magnet-ссылки и описания медиа\nДоступна VIP-подписка (включено 3 бесплатных поиска в день)\nLanzouCloud (пароль: 8888)",
-    "pt": "Adicionados novos pools independentes (52 pools / 85 regras), melhorias em links magnet e detalhes de mídia\nAssinatura VIP disponível (inclui 3 buscas diárias gratuitas)\nLanzouCloud (senha: 8888)",
-    "ja": "独立検索プールを52プール（85ルール）へ拡充、マグネット解析とメディア詳細を改善\nVIPメンバーシップ対応（毎日3回の無料検索付き）\nLanzouCloud（パスワード：8888）",
-    "ko": "독립 검색 풀 52개(85개 규칙)로 확장, 마그넷 파싱 및 미디어 상세 정보 개선\nVIP 멤버십 지원 (매일 무료 검색 3회 제공)\nLanzouCloud (비밀번호: 8888)",
-    "fr": "Extension à 52 pools de recherche indépendants (85 règles), amélioration des liens magnet et des fiches médias\nAbonnement VIP disponible (3 recherches gratuites par jour incluses)\nLanzouCloud (mot de passe : 8888)",
-    "de": "Erweitert auf 52 unabhängige Such-Pools (85 Regeln), verbesserte Magnet-Analyse und Mediendetails\nVIP-Mitgliedschaft verfügbar (inkl. 3 kostenloser Suchen täglich)\nLanzouCloud (Passwort: 8888)",
-    "ar": "توسيع البحث إلى 52 مجمعاً مستقلاً (85 قاعدة) وتحسين روابط المغناطيس وتفاصيل الوسائط\nتوفّر عضوية VIP (مع 3 عمليات بحث مجانية يومياً)\nLanzouCloud (كلمة المرور: 8888)"
+    "zh": "新增11个磁力源（共62个独立源），优化搜索速度，修复已知Bug\n蓝奏云(密码：8888)",
+    "en": "Added 11 new magnet sources (62 independent pools total), improved search speed, and fixed known bugs\nLanzouCloud (password: 8888)",
+    "es": "Se añadieron 11 nuevas fuentes magnet (62 en total), se mejoró la velocidad de búsqueda y se corrigieron errores\nLanzouCloud (contraseña: 8888)",
+    "ru": "Добавлено 11 новых источников magnet (всего 62), ускорен поиск и исправлены известные ошибки\nLanzouCloud (пароль: 8888)",
+    "pt": "Adicionadas 11 novas fontes magnet (62 no total), velocidade de busca aprimorada e correção de bugs\nLanzouCloud (senha: 8888)",
+    "ja": "マグネットソースを11件追加（計62ソース）、検索速度を改善し既知の不具合を修正\nLanzouCloud（パスワード：8888）",
+    "ko": "마그넷 소스 11개 추가(총 62개), 검색 속도 개선 및 알려진 버그 수정\nLanzouCloud (비밀번호: 8888)",
+    "fr": "Ajout de 11 nouvelles sources magnet (62 au total), recherche plus rapide et correction de bugs\nLanzouCloud (mot de passe : 8888)",
+    "de": "11 neue Magnet-Quellen hinzugefügt (insgesamt 62), Suchgeschwindigkeit verbessert und bekannte Fehler behoben\nLanzouCloud (Passwort: 8888)",
+    "ar": "إضافة 11 مصدراً جديداً للروابط المغناطيسية (الإجمالي 62)، وتحسين سرعة البحث وإصلاح الأخطاء المعروفة\nLanzouCloud (كلمة المرور: 8888)"
   },
   "source_expiry_hours": 72,
   "source_schema_version": 1,
-  "updated_at": "2026-12-22T00:35:54Z"
+  "updated_at": "2026-12-25T00:47:23Z"
 }
