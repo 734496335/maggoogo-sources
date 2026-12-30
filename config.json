@@ -1,29 +1,29 @@
 {
-  "latest_version": "0.3.8",
+  "latest_version": "0.3.9",
   "min_version": "0.2.5",
   "download": {
-    "primary": "https://media.magnetgoogo.com/apk/v0.3.8/app-release.apk",
+    "primary": "https://media.magnetgoogo.com/apk/v0.3.9/app-release.apk",
     "mirrors": [
-      "https://wwbdy.lanzn.com/i0voR4kwv4pc",
+      "https://wwbdy.lanzn.com/igdkY4l9fzaf",
       "https://magnetgoogo.com",
-      "https://api.naoshiquan.com/download/v0.3.8/app-release.apk",
-      "https://github.com/734496335/magnetgoogo/releases/download/v0.3.8/app-release.apk"
+      "https://api.naoshiquan.com/download/v0.3.9/app-release.apk",
+      "https://github.com/734496335/magnetgoogo/releases/download/v0.3.9/app-release.apk"
     ]
   },
-  "announcement": "新增多源4K影视与动画番剧频道，优化导航分类；升级对话式反馈与实时红点提醒，修复大字体显示\n蓝奏云(密码：8888)",
+  "announcement": "元旦献礼：新增并实测扩充至63个搜索源（100条稳定线路），下线异常风险源，重点提升会员多源聚合体验；深度修复安卓后台服务与界面渲染崩溃问题\n蓝奏云(密码：8888)",
   "announcement_i18n": {
-    "zh": "新增多源4K影视与动画番剧频道，优化导航分类；升级对话式反馈与实时红点提醒，修复大字体显示\n蓝奏云(密码：8888)",
-    "en": "Added multi-source 4K media & Anime channel with redesigned tabs; upgraded conversational support chat with reply alerts and fixed large-font display\nLanzouCloud (password: 8888)",
-    "es": "Se añadieron fuentes 4K y canal de Anime con nueva navegación; soporte conversacional con alertas de respuesta y mejoras en texto grande\nLanzouCloud (contraseña: 8888)",
-    "ru": "Добавлены 4K-источники и раздел Аниме с новой навигацией; обновлён чат поддержки с уведомлениями об ответах и улучшен крупный шрифт\nLanzouCloud (пароль: 8888)",
-    "pt": "Adicionadas fontes 4K e canal de Anime com nova navegação; suporte em conversa com alertas de resposta e melhorias em fontes grandes\nLanzouCloud (senha: 8888)",
-    "ja": "多ソース4K映像とアニメチャンネルを追加しナビを刷新；対話式サポートと返信通知を追加、大文字表示を改善\nLanzouCloud（パスワード：8888）",
-    "ko": "다중 4K 미디어 및 애니메이션 채널 추가 및 탭 개편; 대화형 문의·답변 알림 업그레이드 및 큰 글꼴 표시 개선\nLanzouCloud (비밀번호: 8888)",
-    "fr": "Ajout des sources 4K et de l'onglet Anime avec navigation repensée ; support conversationnel avec alertes de réponse et améliorations grand texte\nLanzouCloud (mot de passe : 8888)",
-    "de": "Multi-Quellen-4K-Medien & Anime-Kanal mit neuer Navigation hinzugefügt; Chat-Support mit Antwort-Hinweisen und bessere Großschrift-Darstellung\nLanzouCloud (Passwort: 8888)",
-    "ar": "إضافة مصادر 4K وقناة الأنمي مع تنقل محدّث؛ ترقية دعم المحادثات مع تنبيهات الرد وتحسين عرض الخط الكبير\nLanzouCloud (كلمة المرور: 8888)"
+    "zh": "元旦献礼：新增并实测扩充至63个搜索源（100条稳定线路），下线异常风险源，重点提升会员多源聚合体验；深度修复安卓后台服务与界面渲染崩溃问题\n蓝奏云(密码：8888)",
+    "en": "New Year Update: Expanded to 63 verified search sources (100 routes) with safer source filtering for enhanced member search, plus deep fixes for Android background & UI crashes\nLanzouCloud (password: 8888)",
+    "es": "Edición de Año Nuevo: ampliado a 63 fuentes de búsqueda verificadas (100 rutas) con filtrado más seguro para miembros y correcciones profundas de cierres en Android\nLanzouCloud (contraseña: 8888)",
+    "ru": "Новогоднее обновление: расширено до 63 проверенных источников поиска (100 маршрутов) с безопасной фильтрацией и глубоким исправлением сбоев Android\nLanzouCloud (пароль: 8888)",
+    "pt": "Edição de Ano Novo: expandido para 63 fontes de busca verificadas (100 rotas) com filtragem mais segura para assinantes e correções profundas de falhas no Android\nLanzouCloud (senha: 8888)",
+    "ja": "新年アップデート：検証済み63検索ソース（100ルート）へ拡充し会員検索体験を強化、危険ソースを除外しAndroidのバックグラウンド・描画クラッシュを修正\nLanzouCloud（パスワード：8888）",
+    "ko": "신년 업데이트: 검증된 63개 검색 소스(100개 경로)로 확장하고 위험 소스를 제외했으며, Android 백그라운드 및 화면 충돌 문제를 깊이 수정했습니다\nLanzouCloud (비밀번호: 8888)",
+    "fr": "Mise à jour du Nouvel An : extension à 63 sources de recherche vérifiées (100 routes) avec filtrage renforcé et corrections majeures des plantages Android\nLanzouCloud (mot de passe : 8888)",
+    "de": "Neujahrs-Update: Auf 63 geprüfte Suchquellen (100 Routen) mit sichererer Filterung erweitert sowie tiefgreifende Behebung von Android-Abstürzen\nLanzouCloud (Passwort: 8888)",
+    "ar": "تحديث العام الجديد: التوسع إلى 63 مصدر بحث موثّقًا (100 مسار) مع تصفية أكثر أمانًا وإصلاحات عميقة لأعطال الخلفية والواجهة على أندرويد\nLanzouCloud (كلمة المرور: 8888)"
   },
   "source_expiry_hours": 72,
   "source_schema_version": 1,
-  "updated_at": "2026-12-27T00:05:41Z"
+  "updated_at": "2026-12-30T12:08:38Z"
 }
