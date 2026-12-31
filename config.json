@@ -1,29 +1,29 @@
 {
-  "latest_version": "0.3.9",
+  "latest_version": "0.3.10",
   "min_version": "0.2.5",
   "download": {
-    "primary": "https://media.magnetgoogo.com/apk/v0.3.9/app-release.apk",
+    "primary": "https://media.magnetgoogo.com/apk/v0.3.10/app-release.apk",
     "mirrors": [
-      "https://wwbdy.lanzn.com/igdkY4l9fzaf",
+      "https://wwbdy.lanzn.com/i9cjY4lcz2gb",
       "https://magnetgoogo.com",
-      "https://api.naoshiquan.com/download/v0.3.9/app-release.apk",
-      "https://github.com/734496335/magnetgoogo/releases/download/v0.3.9/app-release.apk"
+      "https://api.naoshiquan.com/download/v0.3.10/app-release.apk",
+      "https://github.com/734496335/magnetgoogo/releases/download/v0.3.10/app-release.apk"
     ]
   },
-  "announcement": "元旦献礼：新增并实测扩充至63个搜索源（100条稳定线路），下线异常风险源，重点提升会员多源聚合体验；深度修复安卓后台服务与界面渲染崩溃问题\n蓝奏云(密码：8888)",
+  "announcement": "重磅流畅度与账号体验升级：登录免验证码且登录态持久有效，注册/找回新增算术安全验证补偿；63个搜索源按实测速度排序、首包秒出；影视资源新增「高分」标签与「最近更新/最新发布」排序切换，并深度加固后台服务稳定性\n蓝奏云(密码：8888)",
   "announcement_i18n": {
-    "zh": "元旦献礼：新增并实测扩充至63个搜索源（100条稳定线路），下线异常风险源，重点提升会员多源聚合体验；深度修复安卓后台服务与界面渲染崩溃问题\n蓝奏云(密码：8888)",
-    "en": "New Year Update: Expanded to 63 verified search sources (100 routes) with safer source filtering for enhanced member search, plus deep fixes for Android background & UI crashes\nLanzouCloud (password: 8888)",
-    "es": "Edición de Año Nuevo: ampliado a 63 fuentes de búsqueda verificadas (100 rutas) con filtrado más seguro para miembros y correcciones profundas de cierres en Android\nLanzouCloud (contraseña: 8888)",
-    "ru": "Новогоднее обновление: расширено до 63 проверенных источников поиска (100 маршрутов) с безопасной фильтрацией и глубоким исправлением сбоев Android\nLanzouCloud (пароль: 8888)",
-    "pt": "Edição de Ano Novo: expandido para 63 fontes de busca verificadas (100 rotas) com filtragem mais segura para assinantes e correções profundas de falhas no Android\nLanzouCloud (senha: 8888)",
-    "ja": "新年アップデート：検証済み63検索ソース（100ルート）へ拡充し会員検索体験を強化、危険ソースを除外しAndroidのバックグラウンド・描画クラッシュを修正\nLanzouCloud（パスワード：8888）",
-    "ko": "신년 업데이트: 검증된 63개 검색 소스(100개 경로)로 확장하고 위험 소스를 제외했으며, Android 백그라운드 및 화면 충돌 문제를 깊이 수정했습니다\nLanzouCloud (비밀번호: 8888)",
-    "fr": "Mise à jour du Nouvel An : extension à 63 sources de recherche vérifiées (100 routes) avec filtrage renforcé et corrections majeures des plantages Android\nLanzouCloud (mot de passe : 8888)",
-    "de": "Neujahrs-Update: Auf 63 geprüfte Suchquellen (100 Routen) mit sichererer Filterung erweitert sowie tiefgreifende Behebung von Android-Abstürzen\nLanzouCloud (Passwort: 8888)",
-    "ar": "تحديث العام الجديد: التوسع إلى 63 مصدر بحث موثّقًا (100 مسار) مع تصفية أكثر أمانًا وإصلاحات عميقة لأعطال الخلفية والواجهة على أندرويد\nLanzouCloud (كلمة المرور: 8888)"
+    "zh": "重磅流畅度与账号体验升级：登录免验证码且登录态持久有效，注册/找回新增算术安全验证补偿；63个搜索源按实测速度排序、首包秒出；影视资源新增「高分」标签与「最近更新/最新发布」排序切换，并深度加固后台服务稳定性\n蓝奏云(密码：8888)",
+    "en": "Major Speed & Account Upgrade: Captcha-free login with persistent sessions and math fallback verification for sign-up/recovery; 63 search sources ranked by real speed for instant first results; new Top Rated tag and Updated/Released sorting in Media Resources, plus background stability fixes\nLanzouCloud (password: 8888)",
+    "es": "Gran mejora de velocidad y cuenta: inicio de sesión sin captcha con sesiones persistentes y verificación matemática de respaldo; 63 fuentes de búsqueda ordenadas por velocidad real; nueva etiqueta Mejor Valoradas y orden por actualización/estreno en Recursos Multimedia\nLanzouCloud (contraseña: 8888)",
+    "ru": "Крупное обновление скорости и аккаунта: вход без капчи с постоянной сессией и резервной математической проверкой; 63 источника поиска отсортированы по реальной скорости; добавлен тег «Высокий рейтинг» и сортировка по обновлению/выходу в разделе Медиа\nLanzouCloud (пароль: 8888)",
+    "pt": "Grande melhoria de velocidade e conta: login sem captcha com sessões persistentes e verificação matemática alternativa; 63 fontes de busca ordenadas por velocidade real; nova tag Bem Avaliados e ordenação por atualização/lançamento em Mídia\nLanzouCloud (senha: 8888)",
+    "ja": "大幅な高速化とアカウント体験改善：キャプチャ不要ログイン・永続セッション・登録/復旧の計算認証フォールバックを追加；63検索ソースを実測速度順に最適化し初回表示を高速化；メディア資源に「高評価」タグと「最近更新/最新公開」並び替えを追加\nLanzouCloud（パスワード：8888）",
+    "ko": "속도 및 계정 경험 대폭 개선: 캡차 없는 로그인·영구 세션·가입/복구 산술 인증 보조 추가; 63개 검색 소스를 실측 속도순으로 최적화해 첫 결과 표시 가속; 미디어 리소스에 「고평점」 태그 및 「최근 업데이트/최신 출시」 정렬 추가\nLanzouCloud (비밀번호: 8888)",
+    "fr": "Mise à jour majeure vitesse & compte : connexion sans captcha avec sessions persistantes et secours mathématique à l'inscription ; 63 sources de recherche classées par vitesse réelle ; nouveau filtre Mieux notés et tri Récent/Sortie dans Ressources Média\nLanzouCloud (mot de passe : 8888)",
+    "de": "Großes Geschwindigkeits- & Konto-Update: Captcha-freier Login mit dauerhaften Sitzungen und Mathe-Fallback bei Registrierung/Wiederherstellung; 63 Suchquellen nach realer Geschwindigkeit sortiert; neuer Filter Top bewertet sowie Sortierung nach Aktualisierung/Erscheinung in Medien\nLanzouCloud (Passwort: 8888)",
+    "ar": "تحديث كبير للسرعة وتجربة الحساب: تسجيل دخول بلا تحقق مع جلسات دائمة وتحقق حسابي بديل للتسجيل والاسترداد؛ ترتيب 63 مصدر بحث حسب السرعة الفعلية لنتائج فورية؛ إضافة وسم «الأعلى تقييمًا» والفرز حسب التحديث/الإصدار في موارد الوسائط\nLanzouCloud (كلمة المرور: 8888)"
   },
   "source_expiry_hours": 72,
   "source_schema_version": 1,
-  "updated_at": "2026-12-30T12:08:38Z"
+  "updated_at": "2026-12-31T11:42:20Z"
 }
