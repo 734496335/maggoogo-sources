@@ -1,29 +1,29 @@
 {
-  "latest_version": "0.3.10",
+  "latest_version": "0.3.11",
   "min_version": "0.2.5",
   "download": {
-    "primary": "https://media.magnetgoogo.com/apk/v0.3.10/app-release.apk",
+    "primary": "https://media.magnetgoogo.com/apk/v0.3.11/app-release.apk",
     "mirrors": [
-      "https://wwbdy.lanzn.com/i9cjY4lcz2gb",
+      "https://wwbdy.lanzn.com/iwSrr4li3j0b",
       "https://magnetgoogo.com",
-      "https://api.naoshiquan.com/download/v0.3.10/app-release.apk",
-      "https://github.com/734496335/magnetgoogo/releases/download/v0.3.10/app-release.apk"
+      "https://api.naoshiquan.com/download/v0.3.11/app-release.apk",
+      "https://github.com/734496335/magnetgoogo/releases/download/v0.3.11/app-release.apk"
     ]
   },
-  "announcement": "重磅流畅度与账号体验升级：登录免验证码且登录态持久有效，注册/找回新增算术安全验证补偿；63个搜索源按实测速度排序、首包秒出；影视资源新增「高分」标签与「最近更新/最新发布」排序切换，并深度加固后台服务稳定性\n蓝奏云(密码：8888)",
+  "announcement": "性能与源库全面升级：搜索源扩容至69个并按实测速度重排，搜索结果更全更快；新增月卡会员（¥48/30天）灵活体验并优化会员卡片与大字体适配；原生加密与搜索解析引擎深度加速，浏览切换更流畅\n蓝奏云(密码：8888)",
   "announcement_i18n": {
-    "zh": "重磅流畅度与账号体验升级：登录免验证码且登录态持久有效，注册/找回新增算术安全验证补偿；63个搜索源按实测速度排序、首包秒出；影视资源新增「高分」标签与「最近更新/最新发布」排序切换，并深度加固后台服务稳定性\n蓝奏云(密码：8888)",
-    "en": "Major Speed & Account Upgrade: Captcha-free login with persistent sessions and math fallback verification for sign-up/recovery; 63 search sources ranked by real speed for instant first results; new Top Rated tag and Updated/Released sorting in Media Resources, plus background stability fixes\nLanzouCloud (password: 8888)",
-    "es": "Gran mejora de velocidad y cuenta: inicio de sesión sin captcha con sesiones persistentes y verificación matemática de respaldo; 63 fuentes de búsqueda ordenadas por velocidad real; nueva etiqueta Mejor Valoradas y orden por actualización/estreno en Recursos Multimedia\nLanzouCloud (contraseña: 8888)",
-    "ru": "Крупное обновление скорости и аккаунта: вход без капчи с постоянной сессией и резервной математической проверкой; 63 источника поиска отсортированы по реальной скорости; добавлен тег «Высокий рейтинг» и сортировка по обновлению/выходу в разделе Медиа\nLanzouCloud (пароль: 8888)",
-    "pt": "Grande melhoria de velocidade e conta: login sem captcha com sessões persistentes e verificação matemática alternativa; 63 fontes de busca ordenadas por velocidade real; nova tag Bem Avaliados e ordenação por atualização/lançamento em Mídia\nLanzouCloud (senha: 8888)",
-    "ja": "大幅な高速化とアカウント体験改善：キャプチャ不要ログイン・永続セッション・登録/復旧の計算認証フォールバックを追加；63検索ソースを実測速度順に最適化し初回表示を高速化；メディア資源に「高評価」タグと「最近更新/最新公開」並び替えを追加\nLanzouCloud（パスワード：8888）",
-    "ko": "속도 및 계정 경험 대폭 개선: 캡차 없는 로그인·영구 세션·가입/복구 산술 인증 보조 추가; 63개 검색 소스를 실측 속도순으로 최적화해 첫 결과 표시 가속; 미디어 리소스에 「고평점」 태그 및 「최근 업데이트/최신 출시」 정렬 추가\nLanzouCloud (비밀번호: 8888)",
-    "fr": "Mise à jour majeure vitesse & compte : connexion sans captcha avec sessions persistantes et secours mathématique à l'inscription ; 63 sources de recherche classées par vitesse réelle ; nouveau filtre Mieux notés et tri Récent/Sortie dans Ressources Média\nLanzouCloud (mot de passe : 8888)",
-    "de": "Großes Geschwindigkeits- & Konto-Update: Captcha-freier Login mit dauerhaften Sitzungen und Mathe-Fallback bei Registrierung/Wiederherstellung; 63 Suchquellen nach realer Geschwindigkeit sortiert; neuer Filter Top bewertet sowie Sortierung nach Aktualisierung/Erscheinung in Medien\nLanzouCloud (Passwort: 8888)",
-    "ar": "تحديث كبير للسرعة وتجربة الحساب: تسجيل دخول بلا تحقق مع جلسات دائمة وتحقق حسابي بديل للتسجيل والاسترداد؛ ترتيب 63 مصدر بحث حسب السرعة الفعلية لنتائج فورية؛ إضافة وسم «الأعلى تقييمًا» والفرز حسب التحديث/الإصدار في موارد الوسائط\nLanzouCloud (كلمة المرور: 8888)"
+    "zh": "性能与源库全面升级：搜索源扩容至69个并按实测速度重排，搜索结果更全更快；新增月卡会员（¥48/30天）灵活体验并优化会员卡片与大字体适配；原生加密与搜索解析引擎深度加速，浏览切换更流畅\n蓝奏云(密码：8888)",
+    "en": "Major Speed, Source & Membership Upgrade: Expanded to 69 speed-ranked search sources for faster, richer results; new flexible Monthly VIP tier (¥48/30 days) with refined cards and large-font layout; native crypto and parser engine acceleration for smoother browsing\nLanzouCloud (password: 8888)",
+    "es": "Gran mejora de velocidad, fuentes y membresía: ampliado a 69 fuentes de búsqueda ordenadas por velocidad real; nuevo plan VIP mensual flexible (¥48/30 días) con tarjetas optimizadas y soporte de fuente grande; aceleración nativa de cifrado y análisis para mayor fluidez\nLanzouCloud (contraseña: 8888)",
+    "ru": "Крупное обновление скорости, источников и подписки: расширено до 69 источников поиска с сортировкой по реальной скорости; добавлен гибкий месячный VIP-тариф (¥48/30 дней) и улучшена адаптация крупного шрифта; нативное ускорение шифрования и парсера для плавной работы\nLanzouCloud (пароль: 8888)",
+    "pt": "Grande melhoria de velocidade, fontes e assinatura: expandido para 69 fontes de busca ordenadas por velocidade real; novo plano VIP mensal flexível (¥48/30 dias) com cartões refinados e suporte a fonte grande; aceleração nativa de criptografia e análise para navegação mais fluida\nLanzouCloud (senha: 8888)",
+    "ja": "速度・ソース・会員機能の全面強化：69検索ソースへ拡充し実測速度順に最適化；柔軟な月額VIPプラン（¥48/30日）を追加し会員カードと大文字表示を改善；ネイティブ暗号化と解析エンジンの高速化でさらに滑らかに\nLanzouCloud（パスワード：8888）",
+    "ko": "속도·소스·멤버십 전면 업그레이드: 69개 검색 소스로 확장 및 실측 속도순 최적화; 유연한 월간 VIP 플랜(¥48/30일) 추가 및 멤버십 카드·큰 글꼴 대응 개선; 네이티브 암호화 및 파서 엔진 가속으로 더 부드러운 탐색\nLanzouCloud (비밀번호: 8888)",
+    "fr": "Mise à jour majeure vitesse, sources et abonnement : 69 sources de recherche classées par vitesse réelle ; nouvelle formule VIP mensuelle flexible (¥48/30 jours) avec cartes affinées et support grande police ; accélération native du chiffrement et de l'analyseur\nLanzouCloud (mot de passe : 8888)",
+    "de": "Großes Geschwindigkeits-, Quellen- & Abo-Update: Erweitert auf 69 nach realer Geschwindigkeit sortierte Suchquellen; neuer flexibler Monats-VIP-Tarif (¥48/30 Tage) mit optimierten Karten und Großschrift-Layout; native Krypto- und Parser-Beschleunigung für flüssige Nutzung\nLanzouCloud (Passwort: 8888)",
+    "ar": "ترقية شاملة للسرعة والمصادر والعضوية: التوسع إلى 69 مصدر بحث مرتبة حسب السرعة الفعلية؛ إضافة باقة VIP شهرية مرنة (¥48/30 يومًا) مع تحسين البطاقات ودعم الخط الكبير؛ تسريع التشفير الأصلي ومحرك التحليل لتصفح أكثر سلاسة\nLanzouCloud (كلمة المرور: 8888)"
   },
   "source_expiry_hours": 72,
   "source_schema_version": 1,
-  "updated_at": "2026-12-31T11:42:20Z"
+  "updated_at": "2027-01-02T02:59:48Z"
 }
