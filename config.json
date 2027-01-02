@@ -10,20 +10,20 @@
       "https://github.com/734496335/magnetgoogo/releases/download/v0.3.11/app-release.apk"
     ]
   },
-  "announcement": "性能与源库全面升级：搜索源扩容至69个并按实测速度重排，搜索结果更全更快；新增月卡会员（¥48/30天）灵活体验并优化会员卡片与大字体适配；原生加密与搜索解析引擎深度加速，浏览切换更流畅\n蓝奏云(密码：8888)",
+  "announcement": "1. 新增 6 个优质搜索源（共 69 个），资源覆盖更全面\n2. 搜索速度大幅提高，滑动与切换流畅性大幅增加\n3. 新增月卡会员（¥48/月），开通选择更灵活\n4. 修复已知 Bug，提升运行稳定性\n蓝奏云(密码：8888)",
   "announcement_i18n": {
-    "zh": "性能与源库全面升级：搜索源扩容至69个并按实测速度重排，搜索结果更全更快；新增月卡会员（¥48/30天）灵活体验并优化会员卡片与大字体适配；原生加密与搜索解析引擎深度加速，浏览切换更流畅\n蓝奏云(密码：8888)",
-    "en": "Major Speed, Source & Membership Upgrade: Expanded to 69 speed-ranked search sources for faster, richer results; new flexible Monthly VIP tier (¥48/30 days) with refined cards and large-font layout; native crypto and parser engine acceleration for smoother browsing\nLanzouCloud (password: 8888)",
-    "es": "Gran mejora de velocidad, fuentes y membresía: ampliado a 69 fuentes de búsqueda ordenadas por velocidad real; nuevo plan VIP mensual flexible (¥48/30 días) con tarjetas optimizadas y soporte de fuente grande; aceleración nativa de cifrado y análisis para mayor fluidez\nLanzouCloud (contraseña: 8888)",
-    "ru": "Крупное обновление скорости, источников и подписки: расширено до 69 источников поиска с сортировкой по реальной скорости; добавлен гибкий месячный VIP-тариф (¥48/30 дней) и улучшена адаптация крупного шрифта; нативное ускорение шифрования и парсера для плавной работы\nLanzouCloud (пароль: 8888)",
-    "pt": "Grande melhoria de velocidade, fontes e assinatura: expandido para 69 fontes de busca ordenadas por velocidade real; novo plano VIP mensal flexível (¥48/30 dias) com cartões refinados e suporte a fonte grande; aceleração nativa de criptografia e análise para navegação mais fluida\nLanzouCloud (senha: 8888)",
-    "ja": "速度・ソース・会員機能の全面強化：69検索ソースへ拡充し実測速度順に最適化；柔軟な月額VIPプラン（¥48/30日）を追加し会員カードと大文字表示を改善；ネイティブ暗号化と解析エンジンの高速化でさらに滑らかに\nLanzouCloud（パスワード：8888）",
-    "ko": "속도·소스·멤버십 전면 업그레이드: 69개 검색 소스로 확장 및 실측 속도순 최적화; 유연한 월간 VIP 플랜(¥48/30일) 추가 및 멤버십 카드·큰 글꼴 대응 개선; 네이티브 암호화 및 파서 엔진 가속으로 더 부드러운 탐색\nLanzouCloud (비밀번호: 8888)",
-    "fr": "Mise à jour majeure vitesse, sources et abonnement : 69 sources de recherche classées par vitesse réelle ; nouvelle formule VIP mensuelle flexible (¥48/30 jours) avec cartes affinées et support grande police ; accélération native du chiffrement et de l'analyseur\nLanzouCloud (mot de passe : 8888)",
-    "de": "Großes Geschwindigkeits-, Quellen- & Abo-Update: Erweitert auf 69 nach realer Geschwindigkeit sortierte Suchquellen; neuer flexibler Monats-VIP-Tarif (¥48/30 Tage) mit optimierten Karten und Großschrift-Layout; native Krypto- und Parser-Beschleunigung für flüssige Nutzung\nLanzouCloud (Passwort: 8888)",
-    "ar": "ترقية شاملة للسرعة والمصادر والعضوية: التوسع إلى 69 مصدر بحث مرتبة حسب السرعة الفعلية؛ إضافة باقة VIP شهرية مرنة (¥48/30 يومًا) مع تحسين البطاقات ودعم الخط الكبير؛ تسريع التشفير الأصلي ومحرك التحليل لتصفح أكثر سلاسة\nLanzouCloud (كلمة المرور: 8888)"
+    "zh": "1. 新增 6 个优质搜索源（共 69 个），资源覆盖更全面\n2. 搜索速度大幅提高，滑动与切换流畅性大幅增加\n3. 新增月卡会员（¥48/月），开通选择更灵活\n4. 修复已知 Bug，提升运行稳定性\n蓝奏云(密码：8888)",
+    "en": "1. Added 6 new search sources (69 total) for broader coverage\n2. Significantly faster search speed and much smoother app performance\n3. Added flexible Monthly VIP option (¥48/month)\n4. Fixed known bugs and improved stability\nLanzouCloud (password: 8888)",
+    "es": "1. Añadidas 6 nuevas fuentes de búsqueda (69 en total) para mayor cobertura\n2. Velocidad de búsqueda mucho más rápida y fluidez notablemente mejorada\n3. Nuevo plan VIP mensual flexible (¥48/mes)\n4. Corrección de errores conocidos y mejoras de estabilidad\nLanzouCloud (contraseña: 8888)",
+    "ru": "1. Добавлено 6 новых источников поиска (всего 69) для более полного охвата\n2. Значительно ускорен поиск и заметно повышена плавность работы\n3. Добавлен гибкий месячный VIP-тариф (¥48/мес.)\n4. Исправлены известные ошибки и повышена стабильность\nLanzouCloud (пароль: 8888)",
+    "pt": "1. Adicionadas 6 novas fontes de busca (69 no total) para maior cobertura\n2. Velocidade de busca muito mais rápida e fluidez bastante aprimorada\n3. Novo plano VIP mensal flexível (¥48/mês)\n4. Correção de bugs conhecidos e melhoria na estabilidade\nLanzouCloud (senha: 8888)",
+    "ja": "1. 検索ソースを6個追加（計69個）、カバー範囲がさらに拡大\n2. 検索速度が大幅に向上し、操作の滑らかさも大幅に改善\n3. 柔軟に選べる月額VIPプラン（¥48/月）を追加\n4. 既知の不具合を修正し、安定性を向上\nLanzouCloud（パスワード：8888）",
+    "ko": "1. 신규 검색 소스 6개 추가(총 69개)로 더욱 넓어진 검색 범위\n2. 검색 속도 대폭 향상 및 앱 반응·스크롤 부드러움 대폭 개선\n3. 유연하게 선택 가능한 월간 VIP 플랜(¥48/월) 추가\n4. 알려진 버그 수정 및 안정성 향상\nLanzouCloud (비밀번호: 8888)",
+    "fr": "1. Ajout de 6 nouvelles sources de recherche (69 au total)\n2. Vitesse de recherche fortement accélérée et fluidité nettement améliorée\n3. Nouvelle formule VIP mensuelle flexible (¥48/mois)\n4. Correction de bugs connus et amélioration de la stabilité\nLanzouCloud (mot de passe : 8888)",
+    "de": "1. 6 neue Suchquellen hinzugefügt (insgesamt 69) für breitere Abdeckung\n2. Deutlich höhere Suchgeschwindigkeit und spürbar flüssigere Bedienung\n3. Neuer flexibler Monats-VIP-Tarif (¥48/Monat)\n4. Bekannte Fehler behoben und Stabilität verbessert\nLanzouCloud (Passwort: 8888)",
+    "ar": "1. إضافة 6 مصادر بحث جديدة (الإجمالي 69) لتغطية أوسع\n2. تحسين كبير في سرعة البحث وزيادة ملحوظة في سلاسة التصفح\n3. إضافة باقة VIP شهرية مرنة (¥48/شهريًا)\n4. إصلاح الأخطاء المعروفة وتحسين الاستقرار\nLanzouCloud (كلمة المرور: 8888)"
   },
   "source_expiry_hours": 72,
   "source_schema_version": 1,
-  "updated_at": "2027-01-02T02:59:48Z"
+  "updated_at": "2027-01-02T03:56:17Z"
 }
